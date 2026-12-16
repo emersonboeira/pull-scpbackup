@@ -20,7 +20,7 @@ May be necessary to change the script permission to allow it to run:
 chmod +x pull_scp.sh
 ```
 
-Copy the config_backup_template.conf as config_backup.conf:
+Copy the scp_config_template.conf as scp_config.conf:
 
 ```sh
 cp scp_config_template.conf scp_config.conf
